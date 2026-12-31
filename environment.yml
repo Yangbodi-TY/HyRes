@@ -1,0 +1,8 @@
+name: HyRes
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9.23
+  - pip
+  - pip:
+      - -r requirements.txt

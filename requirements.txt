@@ -1,0 +1,9 @@
+# Python 3.9.23, Linux x86_64. Match the CUDA build used for training.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+numpy==2.0.2
+pandas==2.3.3
+rdkit==2025.9.2
+scikit-learn==1.6.1
+# Pin the numerical backend used by scikit-learn in the training environment.
+scipy==1.13.1
