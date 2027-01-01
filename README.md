@@ -1,6 +1,6 @@
-# Drug Synergy Prediction with Hypergraphs and Retrieval
+# HyRes: drug synergy prediction via hypergraph representation learning and relation-aware retrieval
 
-This repository provides code, data, and pretrained models for predicting drug synergy on ONEIL and ALMANAC.
+This repository provides the code, data, and pretrained models of HyRes for drug synergy prediction on ONEIL and ALMANAC.
 
 ## Installation
 
@@ -25,6 +25,7 @@ Then run the full model.
 ```bash
 python predict.py --dataset ONEIL --split random --mode learn
 ```
+To use the provided pretrained checkpoints, skip the training commands and directly run the prediction command.
 
 Each command runs all five folds. Choose `ONEIL` or `ALMANAC` for `--dataset` and `random`, `cell_line`, or `drug_pair` for `--split`.
 
@@ -37,7 +38,7 @@ python main.py --dataset ONEIL --split random --mode retrieval_only --ablation n
 python predict.py --dataset ONEIL --split random --mode learn --ablation no_dd
 ```
 
-Use the same option in both commands to remove drug–drug retrieval (`no_dd`), drug–cell line retrieval (`no_dc`),  score (`no_score`), or both drug–drug and drug–cell line retrieval (`no_dd_dc`).
+Use the same option in both commands to remove drug–drug retrieval (`no_dd`), drug–cell line retrieval (`no_dc`),  synergy score information (`no_score`), or both drug–drug and drug–cell line retrieval (`no_dd_dc`).
 
 ## Additional Experiments
 
